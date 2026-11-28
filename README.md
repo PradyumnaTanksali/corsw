@@ -24,6 +24,6 @@ pnpm start        # serve the build
 
 ## Deploy
 
-Vercel project `corsw`, production branch `main`. Domains: `corsw.in` and the `*.corsw.in` wildcard — any subdomain not assigned to another project lands on `/demo`; `www.corsw.in` redirects to the apex.
+Vercel project `corsw`, production branch `main`. Domains: `corsw.com` and the `*.corsw.com` wildcard — any subdomain not assigned to another project lands on `/demo`; `www.corsw.com` redirects to the apex.
 
-Contact: hello@corsw.in
+Contact: hello@corsw.com

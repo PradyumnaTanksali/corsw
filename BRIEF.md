@@ -1,6 +1,6 @@
 # CORSW — Site Brief
 
-> **corsw.in is the public home of Corner Software (Corsw)**, a software company that builds and operates industry platforms (Arogyam, StreamLine, Ordio) on one engineering foundation, and engineers custom platforms to the same standards. The site shows what each platform does, the architecture behind it, and two ways forward: request a demo or start a project.
+> **corsw.com is the public home of Corner Software (Corsw)**, a software company that builds and operates industry platforms (Arogyam, StreamLine, Ordio) on one engineering foundation, and engineers custom platforms to the same standards. The site shows what each platform does, the architecture behind it, and two ways forward: request a demo or start a project.
 >
 > Product truth lives in `PRODUCT.md`. The visual system is recorded in `DESIGN.md` (sidecar `.impeccable/design.json`). This file holds the information architecture, the copy bank and the hard rules.
 
@@ -11,7 +11,7 @@
 - **Name:** Corner Software · `corsw`. Etymology: *"Software at every corner."*
 - **Positioning:** Industry platforms for healthcare, manufacturing and food service, built, hosted and run by Corner Software, plus custom platforms engineered to the same standards.
 - **One-line:** *Corner Software · Industry platforms, built and run.*
-- **Contact:** `hello@corsw.in`. The only address, everywhere.
+- **Contact:** `hello@corsw.com`. The only address, everywhere.
 
 **Tone:**
 - Professional and plain. Short sentences. Periods over commas.
@@ -57,14 +57,14 @@ Hero              ink — ordinal, sector, status, name, tagline, capture
 All products      ink — back to the products on /#products
 ```
 
-**`/demo`** — the operating products under a short header, a demo mailto and a closing "See one running." block. Noindex. Every unassigned `*.corsw.in` subdomain shows it at `/`.
+**`/demo`** — the operating products under a short header, a demo mailto and a closing "See one running." block. Noindex. Every unassigned `*.corsw.com` subdomain shows it at `/`.
 
 **Host routing in `next.config.ts`** (redirects / rewrites / headers with `has: host`, no function on the request path; `pnpm test` covers it):
-- `www.corsw.in` → 308 to `https://corsw.in` + path + query.
-- any other `*.corsw.in` at `/` → rewrite to `/demo`.
-- every host except `corsw.in` → `X-Robots-Tag: noindex`.
+- `www.corsw.com` → 308 to `https://corsw.com` + path + query.
+- any other `*.corsw.com` at `/` → rewrite to `/demo`.
+- every host except `corsw.com` → `X-Robots-Tag: noindex`.
 
-Links on the site: the email, `/demo`, `/products/<slug>`, `/engineering/<slug>`, the bar's `Portal →` (portal.corsw.in, the team portal; owner decision 2026-09-28), and internal navigation only. No other external links.
+Links on the site: the email, `/demo`, `/products/<slug>`, `/engineering/<slug>`, the bar's `Portal →` (portal.corsw.com, the team portal; owner decision 2026-09-28), and internal navigation only. No other external links.
 
 ## 3. Chapters
 
@@ -153,7 +153,7 @@ Beside the pillars, the `platform` system diagram (`lib/diagrams.ts`) assembles 
 **Never**
 - Headcount ("one person", "People: One"), "Pvt. Ltd.", team or investor claims, "just getting started" framing.
 - Counts, dates, issue numbers or version strings in visible copy (tables excepted for data).
-- External links. Ways out: the email (Request a demo, Start a project) and the bar's `Portal →` to portal.corsw.in. /demo serves unassigned subdomains and is not linked from the home page.
+- External links. Ways out: the email (Request a demo, Start a project) and the bar's `Portal →` to portal.corsw.com. /demo serves unassigned subdomains and is not linked from the home page.
 - A project on the site that isn't shipped or in build; tenant or client names on cards.
 - A contact form or nav menu.
 - Rounded corners, gradients (the column and dot grids excepted), shadows, an icon library.

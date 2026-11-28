@@ -8,10 +8,10 @@
 
 ```
 public/brand/
-├── logo-light-64.png   ← https://corsw.in/CORSW_BG_LIGHT_64x64.png
-├── logo-dark-64.png    ← https://corsw.in/CORSW_BG_DARK_64x64.png
-├── logo-light-32.png   ← https://corsw.in/CORSW_BG_LIGHT_32x32.png
-└── logo-dark-32.png    ← https://corsw.in/CORSW_BG_DARK_32x32.png
+├── logo-light-64.png   ← https://corsw.com/CORSW_BG_LIGHT_64x64.png
+├── logo-dark-64.png    ← https://corsw.com/CORSW_BG_DARK_64x64.png
+├── logo-light-32.png   ← https://corsw.com/CORSW_BG_LIGHT_32x32.png
+└── logo-dark-32.png    ← https://corsw.com/CORSW_BG_DARK_32x32.png
 ```
 
 **Note:** These are favicon-resolution. The brief calls for a **vector mark** in §6 — a custom-built SVG monogram (corner shape with vermillion inset square). Don't try to upscale these PNGs. Treat the existing favicon as a style reference only.
@@ -27,10 +27,10 @@ Add this to your repo root as `scripts/fetch-assets.sh`:
 set -euo pipefail
 mkdir -p public/brand
 
-curl -sLo public/brand/logo-light-64.png "https://corsw.in/CORSW_BG_LIGHT_64x64.png"
-curl -sLo public/brand/logo-dark-64.png  "https://corsw.in/CORSW_BG_DARK_64x64.png"
-curl -sLo public/brand/logo-light-32.png "https://corsw.in/CORSW_BG_LIGHT_32x32.png"
-curl -sLo public/brand/logo-dark-32.png  "https://corsw.in/CORSW_BG_DARK_32x32.png"
+curl -sLo public/brand/logo-light-64.png "https://corsw.com/CORSW_BG_LIGHT_64x64.png"
+curl -sLo public/brand/logo-dark-64.png  "https://corsw.com/CORSW_BG_DARK_64x64.png"
+curl -sLo public/brand/logo-light-32.png "https://corsw.com/CORSW_BG_LIGHT_32x32.png"
+curl -sLo public/brand/logo-dark-32.png  "https://corsw.com/CORSW_BG_DARK_32x32.png"
 
 echo "Done. Now build the new SVG monogram per BRIEF §6.1."
 ```

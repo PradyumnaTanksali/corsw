@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const ORG_ID = "https://corsw.in/#organization";
+const ORG_ID = "https://corsw.com/#organization";
 
 // Section components get only the fields they render.
 const pick = ({ kind, slug, n, name, status, tagline, capture }: (typeof projects)[number]) => ({
@@ -37,8 +37,8 @@ const jsonLd = {
       "@id": ORG_ID,
       name: "Corner Software",
       alternateName: "Corsw",
-      url: "https://corsw.in",
-      logo: "https://corsw.in/brand/monogram-dark.svg",
+      url: "https://corsw.com",
+      logo: "https://corsw.com/brand/monogram-dark.svg",
       description: "Industry platforms, built and run.",
       foundingDate: "2024",
       email: DEMO_EMAIL,
@@ -51,9 +51,9 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://corsw.in/#website",
+      "@id": "https://corsw.com/#website",
       name: "Corner Software",
-      url: "https://corsw.in",
+      url: "https://corsw.com",
       inLanguage: "en",
       publisher: { "@id": ORG_ID },
     },
@@ -68,7 +68,7 @@ const jsonLd = {
           description: p.tagline,
           applicationCategory: "BusinessApplication",
           operatingSystem: "Web",
-          url: `https://corsw.in${projectHref(p)}`,
+          url: `https://corsw.com${projectHref(p)}`,
           publisher: { "@id": ORG_ID },
         },
       })),

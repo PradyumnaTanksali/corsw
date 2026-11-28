@@ -10,10 +10,10 @@ const description =
   "Arogyam for outpatient clinics, StreamLine for manufacturers and trading businesses, Ordio for restaurants and cafés. Request a demo of any of them.";
 
 // On a wildcard host "/" is rewritten back to this page, so links home are absolute.
-const HOME = "https://corsw.in";
+const HOME = "https://corsw.com";
 
 // Noindex: the operating projects under a short header, also served at the
-// root of every unassigned *.corsw.in subdomain. The homepage is the page that ranks.
+// root of every unassigned *.corsw.com subdomain. The homepage is the page that ranks.
 export const metadata: Metadata = {
   title,
   description,
