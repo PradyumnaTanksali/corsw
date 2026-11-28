@@ -14,11 +14,11 @@ const shareDescription = "Industry platforms, built and run. Arogyam · StreamLi
 export const metadata: Metadata = {
   description:
     "Corner Software (Corsw) builds and operates industry platforms for healthcare practices, manufacturers and restaurants, and engineers custom platforms to the same standards. Founded 2024, based in India.",
-  metadataBase: new URL("https://corsw.in"),
+  metadataBase: new URL("https://corsw.com"),
   openGraph: {
     title: "Corner Software",
     description: shareDescription,
-    url: "https://corsw.in",
+    url: "https://corsw.com",
     siteName: "Corner Software",
     locale: "en_US",
     type: "website",

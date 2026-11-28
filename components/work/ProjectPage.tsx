@@ -9,9 +9,9 @@ import { products, projectHref, type Project } from "@/lib/projects";
 
 const ORG = {
   "@type": "Organization",
-  "@id": "https://corsw.in/#organization",
+  "@id": "https://corsw.com/#organization",
   name: "Corner Software",
-  url: "https://corsw.in",
+  url: "https://corsw.com",
 };
 
 export function projectMetadata(project: Project): Metadata {
@@ -43,7 +43,7 @@ export function ProjectPage({ project }: { project: Project }) {
     project.kind === "product"
       ? products[(products.findIndex((p) => p.slug === project.slug) + 1) % products.length]
       : null;
-  const url = `https://corsw.in${projectHref(project)}`;
+  const url = `https://corsw.com${projectHref(project)}`;
 
   const jsonLd =
     project.kind === "product"

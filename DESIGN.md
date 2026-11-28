@@ -93,7 +93,7 @@ Read `PRODUCT.md` for what is true and `BRIEF.md` for structure, copy and hard r
 
 **Creative North Star: "The Issue, the Press and the Drawing"**
 
-corsw.in is one identity, told in three chapters the page scrolls through in order: **bone**, the paper issue (warm off-white, near-black ink, vermillion, EB Garamond italic, a faint column grid); **ink**, the press proof of the same work (near-black ground, bone ink, the work itself, no grid); and **carbon**, the engineering drawing (cool near-black, a dot grid, system diagrams). The three chapters are one register in three states, not three brands: layout, copy and components carry through unchanged, and only the role tokens and the active texture change as the visitor scrolls. Motion is the proof of craft here — reveals, scrubs and pins carry the weight that used to sit in a visitor-controlled toggle.
+corsw.com is one identity, told in three chapters the page scrolls through in order: **bone**, the paper issue (warm off-white, near-black ink, vermillion, EB Garamond italic, a faint column grid); **ink**, the press proof of the same work (near-black ground, bone ink, the work itself, no grid); and **carbon**, the engineering drawing (cool near-black, a dot grid, system diagrams). The three chapters are one register in three states, not three brands: layout, copy and components carry through unchanged, and only the role tokens and the active texture change as the visitor scrolls. Motion is the proof of craft here — reveals, scrubs and pins carry the weight that used to sit in a visitor-controlled toggle.
 
 The former Paper/Schematic switch is gone. There is no theme control anywhere on the site; both incumbent looks survive only as scroll chapters (`PRODUCT.md`, Brand Commitments), in a fixed order, driven by scroll position instead of a click.
 
@@ -155,7 +155,7 @@ Schibsted Grotesk (variable weight 400–900, `next/font/google`) is the only sa
 
 ## Layout
 
-A fixed 56px bar (`components/site/Bar.tsx`, `h-14`) holds only the mark (links home) on the left and, on the right, `Portal →` (portal.corsw.in, in muted ink) then `Request a demo →`. There is no menu, hamburger or second row. `Container` (`components/primitives/Container.tsx`) centers content at `max-width` 1200px with 32px side gutters, rising to 64px from `md`.
+A fixed 56px bar (`components/site/Bar.tsx`, `h-14`) holds only the mark (links home) on the left and, on the right, `Portal →` (portal.corsw.com, in muted ink) then `Request a demo →`. There is no menu, hamburger or second row. `Container` (`components/primitives/Container.tsx`) centers content at `max-width` 1200px with 32px side gutters, rising to 64px from `md`.
 
 From `md`, a section is a 12-column grid: the section folio (`SectionRule`) takes columns 1–3, the content takes columns 4–12 — a 3/9 split, not a 4/8 one. Below `md` everything stacks in source order. Sections are padded 128px top and bottom, rising to 176px from `md` (`py-32 md:py-44` and its `pt`/`pb` equivalents); the Hero and the product/engagement page hero are their own shapes and sit outside this rhythm.
 
@@ -199,7 +199,7 @@ Every animation is created inside `useGSAP` and gated by `gsap.matchMedia()` (`(
 
 ## Components
 
-- **Bar** (`components/site/Bar.tsx`) — fixed, 56px, `border-b border-ink-rule bg-bg`: the mark plus "Corner Software" (home link) on the left; on the right, `Portal →` (portal.corsw.in) in muted ink, then `Request a demo →` in the accent. No menu.
+- **Bar** (`components/site/Bar.tsx`) — fixed, 56px, `border-b border-ink-rule bg-bg`: the mark plus "Corner Software" (home link) on the left; on the right, `Portal →` (portal.corsw.com) in muted ink, then `Request a demo →` in the accent. No menu.
 - **Section folio** (`SectionRule`) — a 1px `--ink-rule` top border above an inline row: the ordinal (`<Ordinal dot>`) sets in the accent face, EB Garamond italic (`font-accent`) at 16px, normal case, no tracking, in the accent colour; the section name follows in Label (mono, 11px, 0.22em, uppercase, muted ink).
 - **Buttons** — square, 1px accent border, Mono data text in the accent (`Request a demo`, the `/demo` CTA and the product `Architecture` CTA; `Start a project`, the engagement `Architecture` CTA). Hover fills the accent and reverses the text to `--bg` (150ms `transition-colors`); focus keeps the shared `:focus-visible` outline, not a fill. There is no secondary button; every other action is a link.
 - **Links** (`.link-draw`, `globals.css`) — mono text, `aria-hidden` `→`. Hover and focus draw a 1px accent underline left to right (`scaleX`, 200ms, `cubic-bezier(0.32, 0.72, 0, 1)`).

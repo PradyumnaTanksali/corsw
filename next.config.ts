@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-const CANONICAL = "corsw.in";
+const CANONICAL = "corsw.com";
 const escaped = CANONICAL.replace(/\./g, "\\.");
 const host = (value: string) => [{ type: "host" as const, value }];
 
@@ -26,7 +26,7 @@ const nextConfig: NextConfig = {
     ];
   },
 
-  // corsw.in owns the *.corsw.in wildcard. Project subdomains (stream., ordio.,
+  // corsw.com owns the *.corsw.com wildcard. Project subdomains (stream., ordio.,
   // arogyam., ssc., …) are assigned to their own Vercel projects and never reach
   // this project; any other subdomain does, and its root shows the demo page.
   async rewrites() {
